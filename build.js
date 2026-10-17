@@ -183,7 +183,7 @@ function bookPurchaseLinks(book, extraClass = '') {
   if (!book.purchase_url) return '';
   const amazon = book.amazon_url || '';
   return `<div class="book-purchase-block ${esc(extraClass)}">
-    <a class="button primary" href="${esc(book.purchase_url)}" target="_blank" rel="noopener noreferrer">${esc(book.purchase_button_label || 'Buy the Book')}</a>
+    <a class="button gold" href="${esc(book.purchase_url)}" target="_blank" rel="noopener noreferrer">${esc(book.purchase_button_label || 'Buy the Book')}</a>
     ${amazon ? `<p class="amazon-note">Amazon Prime member? You can also <a href="${esc(amazon)}" target="_blank" rel="noopener noreferrer">order on Amazon</a> with free Prime shipping.</p>` : ''}
   </div>`;
 }
