@@ -2,20 +2,6 @@
   "meta_title": "Daddy Hunger | The 10 Commandments of Fatherhood",
   "meta_description": "Daddy Hunger helps fathers heal, grow, reconnect, and create a healthier legacy for their children. The 10 Commandments of Fatherhood by Ray Upchurch is now available.",
   "hero_eyebrow": "From Daddy Hunger to a New Legacy of Fatherhood",
-  "hero_title_line_1": "The 10 Commandments",
-  "hero_title_line_2": "of Fatherhood",
-  "hero_lead": "A memoir-driven guide to becoming the kind of father whose children feel safe, seen, heard, loved, and prepared.",
-  "hero_primary_label": "Get the Free Guide",
-  "hero_primary_url": "#guide",
-  "hero_secondary_label": "Buy the Book",
-  "hero_secondary_url": "/book.html#buy",
-  "featured_quote": "“The greatest gift you will ever give your child is the father you are still becoming.”",
-  "mission_heading": "Helping fathers heal, grow, reconnect, and create a healthier legacy.",
-  "mission_paragraphs": [
-    "Daddy Hunger began with a simple but painful truth: many children grow up longing for the presence, protection, affirmation, and love of a father.",
-    "Today, Daddy Hunger is a mission to help fathers become more present, emotionally healthy, trustworthy, and prepared so that every child can feel safe, seen, heard, loved, and prepared."
-  ],
-  "promises_heading": "What every child should experience through a father.",
   "promises": [
     {
       "number": "01",
@@ -43,37 +29,64 @@
       "description": "A child receives the wisdom, values, confidence, and practical guidance needed to face life."
     }
   ],
-  "guide_heading": "Begin with five promises you can practice today.",
-  "guide_description": "Get the practical Daddy Hunger guide for helping children feel safe, seen, heard, loved, and prepared. It includes a clear promise, a short explanation, and one action step for each area.",
   "guide_preview_title": "5 Promises Every Child Needs From Their Father",
   "guide_preview_description": "A practical guide to helping children feel safe, seen, heard, loved, and prepared.",
-  "book_feature_heading": "Ten principles for healing, responsibility, connection, and legacy.",
-  "book_feature_paragraphs": [
-    "The 10 Commandments of Fatherhood draws from Ray’s childhood, his experience raising two sons, the lessons of divorce and rebuilding, and the stories encountered through Daddy Hunger.",
-    "The book is now available. Order your copy today through Daddy Hunger Press on Bookspace or Amazon."
-  ],
-  "ray_heading": "A father, grandfather, speaker, filmmaker, and creator of Daddy Hunger.",
-  "ray_description": "Ray’s journey into fatherhood began with questions about becoming a good father without having known his own. Through raising his sons, rebuilding after hardship, and years of listening to families across the country, he learned that presence, emotional safety, truth, and love are essential.",
-  "vision_heading": "Heal the Father. Reach the Child. Transform the Legacy.",
-  "vision_description": "Daddy Hunger is growing into a platform for books, practical resources, speaking engagements, workshops, family experiences, media projects, partnerships, and transformational events.",
-  "vision_cards": [
-    {
-      "label": "Speaking",
-      "title": "Invite Ray to your organization",
-      "url": "/speaking.html"
-    },
-    {
-      "label": "Resources",
-      "title": "Download the free fatherhood guide",
-      "url": "/guide.html"
-    },
-    {
-      "label": "Merchandise",
-      "title": "Book-inspired apparel coming fall",
-      "url": "/shop.html"
-    }
-  ],
   "closing_eyebrow": "The Cycle Can Stop Here",
   "closing_heading": "No father can change the past. Every father can decide what happens next.",
-  "closing_line": "Keep becoming."
+  "closing_line": "Keep becoming.",
+  "hero_title_line_1": "Every father leaves an inheritance.",
+  "hero_title_line_2": "The only question is what kind.",
+  "hero_paragraphs": [
+    "It may never be counted in money. It will be counted in what your children carry — your presence or your absence, your peace or your battles, your voice in their head when life gets hard.",
+    "I know, because I grew up without knowing my biological father, and then I had to learn how to be one. This is what I learned."
+  ],
+  "hero_attribution": "Ray Upchurch, author of The 10 Commandments of Fatherhood and creator of the award-winning documentary Daddy Hunger",
+  "start_heading": "You don't have to arrive here the same way. Start where you are.",
+  "start_cards": [
+    {
+      "title": "I grew up without my biological father.",
+      "description": "Then you already know the hunger has a name. Start with the story of a man who carried those questions for forty years — and what happened when they were finally answered.",
+      "link_label": "Read Ray’s story",
+      "url": "/about.html#ray",
+      "second_label": "Watch “The Walking Wounded”",
+      "second_url": "/walking-wounded/"
+    },
+    {
+      "title": "I'm raising mine right now — and some days I'm not sure I'm enough.",
+      "description": "That fear is not your disqualification. It’s where every good father in this book started. The first thing Ray ever thought when he learned he’d be a father was, “I hope I’m good enough.”",
+      "link_label": "Start with Commandment One: Thou Shalt Continue Becoming",
+      "url": "/book.html#commandment-1"
+    },
+    {
+      "title": "There's distance between me and my child.",
+      "description": "Distance is not the end of the story. Repair is a practice, not a personality — and it starts with one honest step today.",
+      "link_label": "Get the free guide: 5 Promises Every Child Needs From Their Father",
+      "url": "/guide.html#download"
+    },
+    {
+      "title": "I'm a grandfather now. What do I leave?",
+      "description": "The same thing you always could: not just what you leave for them, but what you leave in them.",
+      "link_label": "Read Commandment Ten: Break the Cycle and Leave a Healthy Legacy",
+      "url": "/book.html#commandment-10"
+    }
+  ],
+  "featured_quote": "“These Commandments are not because I know everything.\nThey’re the Commandments that I needed.”",
+  "featured_quote_attribution": "Ray Upchurch",
+  "films_heading": "The story is becoming a film series.",
+  "films_description": "Each Commandment is being brought to the screen as a short cinematic film — real stories, real fathers, no pretending. Start with Commandment Five: the night a father decided his children would never carry his battles.",
+  "promises_heading": "What your child is waiting to feel.",
+  "promises_intro": "Every child should be able to say five things about their father. These are the five promises this work helps a father keep:",
+  "endorsements_heading": "Fathers Are Seeing Themselves Here",
+  "endorsements": [
+    {
+      "quote": "“I did not experience it merely as a documentary. I experienced it as a mirror.”",
+      "attribution": "Dr. David R. Inniss, author of Being the Dad I Never Had, from his introduction to the book"
+    },
+    {
+      "quote": "“For a lot of men, there is no road map for how to be a dad, especially if they didn’t have one… Being a father is the greatest privilege and the most important job in the world.”",
+      "attribution": "Dr. Joseph Marshall, Alive & Free / Omega Boys Club, from his foreword to the book"
+    }
+  ],
+  "guide_heading": "Begin with five promises you can practice today.",
+  "guide_description": "You don’t need the whole book to start. The free Daddy Hunger guide gives you five promises — one for each thing your child needs to feel — with one action you can take before the day is over."
 }

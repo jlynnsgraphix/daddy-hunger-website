@@ -1,0 +1,55 @@
+{
+  "heading": "The films of The 10 Commandments of Fatherhood.",
+  "description": "One Commandment at a time, each chapter of the book brought to the screen as a short cinematic story. Watch them in order, or begin with the one that finds you.",
+  "trailer_url": "",
+  "trailer_thumbnail": "",
+  "films": [
+    {
+      "slug": "five",
+      "title": "Commandment Five — Never Make Thy Child a Victim of “My Unfinished Life”",
+      "promise": "Today I will protect my children’s peace by keeping every adult battle in adult hands.",
+      "youtube_url": "",
+      "thumbnail": "",
+      "description": "",
+      "released": true
+    },
+    {
+      "slug": "decision",
+      "title": "The Decision",
+      "promise": "I decided I would never hate anyone or anything more than I love my children.",
+      "youtube_url": "",
+      "thumbnail": "",
+      "description": "",
+      "released": true
+    },
+    {
+      "slug": "ten",
+      "title": "Commandment Ten — Break the Cycle and Leave a Healthy Legacy",
+      "promise": "Every father leaves an inheritance. The only question is what kind.",
+      "youtube_url": "",
+      "thumbnail": "",
+      "description": "",
+      "released": true
+    },
+    {
+      "slug": "walking-wounded",
+      "title": "The Walking Wounded — Commandment Nine: Thou Shalt Heal Thyself",
+      "promise": "So many folks are the walking wounded because they still don’t know where they came from.",
+      "youtube_url": "",
+      "thumbnail": "",
+      "description": "",
+      "released": true
+    },
+    {
+      "slug": "one-last-conversation",
+      "title": "One Last Conversation",
+      "promise": "You were loved… because you were mine.",
+      "youtube_url": "",
+      "thumbnail": "",
+      "description": "",
+      "released": true
+    }
+  ],
+  "closing_heading": "The films are the doorway. The book is the house.",
+  "closing_description": "Each of these stories comes from a chapter of The 10 Commandments of Fatherhood — with a reflection, a promise from Dad, and one step to take today."
+}

@@ -547,3 +547,75 @@ p { margin: 0 0 1.25em; }
 .guide-download-button { margin-top: 6px; }
 .guide-download-help { font-size: 0.92rem; opacity: .72; margin-top: 14px !important; }
 .guide-thanks-section .button-row { margin-top: 18px; justify-content: center; }
+
+/* December editorial and film-series additions */
+.editorial-hero h1 { font-size: clamp(2.6rem,4.6vw,5.1rem); line-height: 1.05; }
+.editorial-lead { color: var(--muted); font-size: 1.06rem; line-height: 1.72; }
+.editorial-lead p { margin: 0 0 15px; }
+.author-credit { font-family: var(--serif); font-style: italic; font-size: 1rem; color: var(--burgundy); }
+.editorial-book-hero .book-page-copy h1 { font-size: clamp(2.7rem,4.5vw,5rem); }
+.editorial-book-hero { align-items: start; }
+.start-grid,.endorsement-grid,.commandments-grid,.film-grid,.featured-film-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; max-width:1200px; margin-inline:auto; }
+.start-card,.endorsement-card,.commandment-card { margin:0; padding:32px; background:var(--cream-light); border:1px solid var(--line); border-top:3px solid var(--gold); }
+.start-card h3,.commandment-card h3 { font-size:clamp(1.35rem,2vw,2rem); line-height:1.2; margin-bottom:16px; }
+.start-card p,.commandment-card blockquote { color:var(--muted); }
+.start-card .text-link { display:block; width:fit-content; font-size:.89rem; line-height:1.5; margin-top:14px; }
+.editorial-quote { padding-block:64px; }
+.quote-credit { margin:18px 0 0; font-size:.88rem; color:var(--gold-light); }
+.home-films,.commandments-section { background:var(--cream-deep); }
+.film-player { position:relative; width:100%; aspect-ratio:16/9; background:var(--burgundy-dark); overflow:hidden; border:1px solid var(--gold); }
+.film-player iframe { display:block; border:0; width:100%; height:100%; }
+.featured-film-grid article { min-width:0; }
+.featured-film-grid h3 { font-size:1.3rem; min-height:2.4em; }
+.film-status,.film-unavailable { color:var(--muted); text-align:center; border:1px solid var(--line); padding:35px 20px; background:var(--cream-light); }
+.centered-actions { justify-content:center; margin-top:32px; }
+.closing-cta > .button-row { justify-content:center; }
+.endorsement-card blockquote { color:var(--burgundy-dark); font-family:var(--serif); font-size:clamp(1.2rem,2vw,1.65rem); line-height:1.5; margin:0 0 20px; }
+.endorsement-card figcaption { color:var(--muted); font-size:.87rem; }
+.book-reader-list { max-width:900px; margin:0 auto; list-style:none; padding:0; display:grid; gap:12px; }
+.book-reader-list li { position:relative; background:var(--cream-light); border:1px solid var(--line); padding:19px 20px 19px 50px; }
+.book-reader-list li::before { content:'◆'; position:absolute; left:20px; top:20px; color:var(--gold); }
+.commandment-card { display:flex; gap:20px; align-items:flex-start; scroll-margin-top:110px; }
+.commandment-number { font-family:var(--serif); color:var(--burgundy); font-size:2.6rem; line-height:1; min-width:1.2em; }
+.commandment-card blockquote { font-family:var(--serif); font-size:1.16rem; line-height:1.5; margin:0; }
+.letter-section { display:grid; grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr); align-items:center; gap:7vw; background:var(--cream-light); }
+.letter-art { max-width:380px; width:100%; min-height:420px; padding:32px; border:3px double var(--gold); background:var(--burgundy-dark); color:var(--cream); display:flex; flex-direction:column; justify-content:center; text-align:center; margin:auto; box-shadow:var(--shadow); }
+.letter-art h3 { color:var(--cream); font-size:clamp(2.4rem,4vw,3.8rem); margin:45px 0 16px; }
+.letter-art p { font-family:var(--serif); font-style:italic; color:var(--gold-light); }
+.letter-art-foot { font-size:.74rem; margin-top:30px; }
+.letter-copy { min-width:0; }
+.buy-editorial { background:var(--burgundy-dark); color:var(--cream); display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr); gap:6vw; align-items:center; }
+.buy-editorial h2 { color:var(--cream); }
+.buy-editorial .section-heading { margin:0; }
+.gift-note { border-left:2px solid var(--gold); padding:12px 0 12px 24px; margin:0; font-size:1.08rem; }
+.button.light-outline { border-color:var(--gold-light); color:var(--cream); background:transparent; }
+.book-invite .section-heading { margin-bottom:0; }
+.film-library-hero { padding-bottom:65px; }
+.film-library-hero h1,.film-detail-hero h1 { font-size:clamp(2.5rem,5vw,4.8rem); line-height:1.1; }
+.film-feature { max-width:920px; margin:0 auto; }
+.film-feature h2 { font-size:1.6rem; }
+.film-library { background:var(--cream-deep); padding-top:65px; }
+.film-card { background:var(--cream-light); border:1px solid var(--line); overflow:hidden; }
+.film-still { display:block; position:relative; aspect-ratio:16/9; background:var(--burgundy-dark); }
+.film-still img { width:100%; height:100%; object-fit:cover; }
+.film-play { color:var(--burgundy-dark); display:grid; place-items:center; position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); border-radius:50%; width:55px; height:55px; background:var(--gold-light); }
+.film-card-copy { padding:26px; }
+.film-card-copy h3 { font-size:1.55rem; line-height:1.18; margin-bottom:14px; }
+.film-card-copy h3 a { text-decoration:none; }
+.film-card-copy p:not(.eyebrow) { color:var(--muted); font-family:var(--serif); font-size:1.1rem; }
+.film-detail-hero { max-width:1180px; margin:auto; }
+.film-detail-hero .section-heading { margin-bottom:30px; }
+.film-detail-hero .eyebrow { margin-top:20px; }
+.film-promise { margin-block:32px; border-left:3px solid var(--gold); padding-left:24px; }
+.film-promise blockquote { margin:0 0 18px; font-family:var(--serif); font-size:clamp(1.45rem,2.6vw,2.3rem); color:var(--burgundy-dark); line-height:1.35; }
+.film-nav { display:grid; grid-template-columns:1fr auto 1fr; align-items:center; gap:20px; padding:24px 7vw; background:var(--cream-deep); }
+.film-nav a { color:var(--burgundy); font-size:.85rem; font-weight:700; }
+.film-nav a:last-child { text-align:right; }
+.footer-meta .footer-book-cta { color:var(--burgundy-dark); background:var(--gold-light); font-weight:800; padding:6px 12px; justify-self:end; }
+.analytics-preferences { justify-self:end; border:0; padding:0; color:var(--gold-light); background:none; font-size:.74rem; cursor:pointer; text-decoration:underline; }
+.analytics-notice { position:fixed; z-index:120; bottom:18px; right:18px; max-width:min(440px,calc(100vw - 36px)); padding:20px; background:var(--cream-light); color:var(--ink); border:1px solid var(--gold); box-shadow:var(--shadow); }
+.analytics-notice p { margin:0 0 12px; font-size:.88rem; }
+.analytics-notice strong { display:block; margin-bottom:6px; color:var(--burgundy-dark); }
+.analytics-notice .button { min-height:40px; padding:10px 15px; }
+@media(max-width:1100px) and (min-width:901px) { .site-header { padding-inline:3vw; } .site-nav { gap:11px; } .site-nav .nav-button { padding-inline:8px; } }
+@media(max-width:760px) { .start-grid,.endorsement-grid,.commandments-grid,.film-grid,.featured-film-grid,.letter-section,.buy-editorial { grid-template-columns:1fr; } .start-card,.commandment-card,.endorsement-card { padding:22px; } .featured-film-grid h3 { min-height:0; } .letter-art { min-height:340px; } .film-nav { grid-template-columns:1fr; text-align:center; } .film-nav a:last-child { text-align:center; } .film-nav span:empty { display:none; } .footer-meta .footer-book-cta,.analytics-preferences { justify-self:center; } }
