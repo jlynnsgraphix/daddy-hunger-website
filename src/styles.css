@@ -371,7 +371,7 @@ p { margin: 0 0 1.25em; }
 }
 .hero-photo-frame img {
   width: 100%;
-  height: 980px;
+  height: 800px;
   object-fit: cover;
   object-position: 50%22%;
 }
@@ -386,7 +386,7 @@ p { margin: 0 0 1.25em; }
   background: var(--burgundy);
   color: var(--cream);
   border-left: 4px solid var(--gold);
-  box-shadow: 0 16px 35px rgba(63,14,24,.2);
+  box-shadow: 0 16px 35px rgba(63,14,2
 }
 .hero-photo-caption span,
 .hero-photo-caption strong { display: block; }
