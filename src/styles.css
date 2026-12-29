@@ -306,7 +306,7 @@ p { margin: 0 0 1.25em; }
   .guide-sheet-front { padding: 36px 28px; }
   .story-layout { padding: 50px 20px 75px; }
   .story-section { padding: 52px 0; }
-  .story-section.emphasized { padding-left: 22px; padding-right: 22px; }
+  .story-section.emphasized { padding-left: 22px; padding-right: 22px; }}
   .book-callout, .closing-story { padding: 38px 24px !important; }
   .impact-list, .platform-grid { grid-template-columns: 1fr; }
   .promise-list.detailed article { grid-template-columns: 1fr; gap: 5px; }
@@ -357,7 +357,7 @@ p { margin: 0 0 1.25em; }
 .hero-photo-frame {
   position: relative;
   min-height: 0;
-  border: 1px solid rgba(104,25,30;
+  border: 1px solid rgba(104,25,39,.2);
   background: var(--burgundy-dark);
   overflow: hidden;
   box-shadow: var(--shadow);
@@ -508,7 +508,7 @@ p { margin: 0 0 1.25em; }
   .hero-photo-stage, .hero-photo-frame { min-height: 440px; }
   .hero-photo-frame img { height:540px;object-position:50%18%;}
   .hero-photo-caption { left: 12px; right: 12px; bottom: 14px; min-width: 0; }
-  .language-guide-section, .m-press-section { padding-left: 22px; padding-right: 22px; }
+  .language-guide-section, .media-press-section{padding-left:22px;padding-right:22px;}
   .speaking-photo-panel img { min-height: 420px; }
   .shop-hero-photo blockquote { font-size: 1rem; }
 }
