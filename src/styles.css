@@ -506,7 +506,7 @@ p { margin: 0 0 1.25em; }
 
 @media (max-width: 620px) {
   .hero-photo-stage, .hero-photo-frame { min-height: 440px; }
-  .hero-photo-frame img { height:680px;object-position:50%18%;}
+  .hero-photo-frame img { height:740px;object-position:50%18%;}
   .hero-photo-caption { left: 12px; right: 12px; bottom: 14px; min-width: 0; }
   .language-guide-section, .media-press-section{padding-left:22px;padding-right:22px;}
   .speaking-photo-panel img { min-height: 420px; }
