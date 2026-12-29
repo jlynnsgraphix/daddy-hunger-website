@@ -306,11 +306,11 @@ p { margin: 0 0 1.25em; }
   .guide-sheet-front { padding: 36px 28px; }
   .story-layout { padding: 50px 20px 75px; }
   .story-section { padding: 52px 0; }
-  .story-section.emphasized { padding-left: 22px; padding-right: 22px; }}
+  .story-section.emphasized { padding-left: 22px; padding-right: 22px; }
   .book-callout, .closing-story { padding: 38px 24px !important; }
   .impact-list, .platform-grid { grid-template-columns: 1fr; }
   .promise-list.detailed article { grid-template-columns: 1fr; gap: 5px; }
-  .guide-cover-large { min-height: 560px; padding: 50px 28px; 
+  .guide-cover-large { min-height: 560px; padding: 50px 28px; }
   .product-art { min-height: 290px; }
   .site-footer { padding: 42px 20px; }
 }
