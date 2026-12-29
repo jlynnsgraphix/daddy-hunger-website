@@ -580,7 +580,7 @@ p { margin: 0 0 1.25em; }
 .commandment-card blockquote { font-family:var(--serif); font-size:1.16rem; line-height:1.5; margin:0; }
 .letter-section { display:grid; grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr); align-items:center; gap:7vw; background:var(--cream-light); }
 .letter-art { max-width:380px; width:100%; min-height:420px; padding:32px; border:3px double var(--gold); background:var(--burgundy-dark); color:var(--cream); display:flex; flex-direction:column; justify-content:center; text-align:center; margin:auto; box-shadow:var(--shadow); }
-.letter-art h3 { color:var(--cream); font-size:clamp(2.4rem,4vw,3.8rem); margin:45px 0 16px; }
+.letter-art h3 { color:var(--cream); font-size:clamp(2.4rem,4vw,3rem); margin:45px 0 16px; }
 .letter-art p { font-family:var(--serif); font-style:italic; color:var(--gold-light); }
 .letter-art-foot { font-size:.74rem; margin-top:30px; }
 .letter-copy { min-width:0; }
