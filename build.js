@@ -315,6 +315,14 @@ function renderGuide(settings, guide) {
   const promises = guide.promises.map((p) => `<article class="promise-card"><span>${esc(p.number)}</span><h3>${esc(p.title)}</h3><p>${esc(p.description)}</p></article>`).join('');
   const languageTopics = (guide.language_guide_topics || []).map((item) => `<span>${esc(item)}</span>`).join('');
   const body = `<main id="main">
+    <section id="letter-guide" class="section language-guide-section">
+      <div class="letter-art"><span class="eyebrow light">Daddy Hunger · A free handout</span><h3>One Last<br>Conversation</h3><p>A letter to write for the people you love</p><span class="letter-art-foot">Inspired by The 10 Commandments of Fatherhood</span></div>
+      <div class="language-guide-copy"><p class="eyebrow">A Free Guide</p><h2>One Last Conversation</h2><p>At the end of his book, Ray wrote one last letter to his sons — the things he most needed them to know. This free guide gives you that letter, ten sentence starters, and a blank page to write your own. Put in your email and the guide opens right away. Then live it backwards.</p>${flodeskForm('oneLastConversation', 'guide-flodesk-form')}</div>
+    </section>
+    <section id="beloved-guide" class="section language-guide-section">
+      <div class="letter-art"><span class="eyebrow light">Daddy Hunger · A free guide</span><h3>Beloved<br>Before Performance</h3><p>The Father Who Spoke First</p><span class="letter-art-foot">From Daddy Hunger</span></div>
+      <div class="language-guide-copy"><p class="eyebrow">A Free Guide</p><h2>Beloved Before Performance</h2><p>A free guide for the walking wounded — the words you may never hear, and suggestions on how to start healing without ever hearing them.</p>${flodeskForm('belovedBeforePerformance', 'guide-flodesk-form')}</div>
+    </section>
     <section id="download" class="guide-page-hero"><div class="guide-cover-large"><span>${esc(settings.brand_name)}</span><h1>${esc(guide.cover_title)}</h1><p>${esc(guide.cover_description)}</p><div class="guide-five"><i>SAFE</i><i>SEEN</i><i>HEARD</i><i>LOVED</i><i>PREPARED</i></div></div><div class="guide-page-copy"><p class="eyebrow">Free Fatherhood Guide</p><h2>${esc(guide.hero_heading)}</h2><p>${esc(guide.hero_description)}</p><ul class="check-list">${checks}</ul>${flodeskForm('fivePromises', 'guide-flodesk-form')}</div></section>
     <section class="section promises-preview"><div class="section-heading centered"><p class="eyebrow">Inside the Guide</p><h2>${esc(guide.preview_heading)}</h2></div><div class="promise-grid">${promises}</div></section>
     <section id="language-guide" class="section language-guide-section">
@@ -323,7 +331,7 @@ function renderGuide(settings, guide) {
     </section>
     <section class="closing-cta"><img src="${esc(settings.heart_logo)}" alt="" class="closing-mark"><p class="eyebrow light">${esc(settings.release_label)}</p><h2>${esc(settings.book_title)}</h2><p>${esc(settings.book_subtitle)}</p><a class="button gold" href="/book.html#buy">Buy the Book</a></section>
   </main>`;
-  return pageShell({ settings, title: guide.meta_title, description: guide.meta_description, active: 'guide', ctaLabel: 'Free Guides', ctaUrl: '#download', announcementUrl: '#download', body });
+  return pageShell({ settings, title: guide.meta_title, description: guide.meta_description, active: 'guide', ctaLabel: 'Free Guides', ctaUrl: '#letter-guide', announcementUrl: '#letter-guide', body });
 }
 
 
