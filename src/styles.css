@@ -310,7 +310,7 @@ p { margin: 0 0 1.25em; }
   .book-callout, .closing-story { padding: 38px 24px !important; }
   .impact-list, .platform-grid { grid-template-columns: 1fr; }
   .promise-list.detailed article { grid-template-columns: 1fr; gap: 5px; }
-  .guide-cover-large { min-height: 560px; padding: 50px 28px; }
+  .guide-cover-large { min-height: 560px; padding: 50px 28px; 
   .product-art { min-height: 290px; }
   .site-footer { padding: 42px 20px; }
 }
@@ -356,8 +356,8 @@ p { margin: 0 0 1.25em; }
 }
 .hero-photo-frame {
   position: relative;
-  min-height: 610px;
-  border: 1px solid rgba(104,25,39,.2);
+  min-height: 0;
+  border: 1px solid rgba(104,25,30;
   background: var(--burgundy-dark);
   overflow: hidden;
   box-shadow: var(--shadow);
@@ -371,12 +371,13 @@ p { margin: 0 0 1.25em; }
 }
 .hero-photo-frame img {
   width: 100%;
-  height: 610px;
+  height: 980px;
   object-fit: cover;
-  object-position: 28% center;
+  object-position: 50%22%;
 }
 .hero-photo-caption {
-  position: absolute;
+  position: static;
+  margin-top:18px;
   left: -22px;
   bottom: 28px;
   z-index: 3;
@@ -498,16 +499,16 @@ p { margin: 0 0 1.25em; }
 @media (max-width: 900px) {
   .language-guide-section, .media-press-section { grid-template-columns: 1fr; }
   .hero-photo-stage, .hero-photo-frame { min-height: 560px; }
-  .hero-photo-frame img { height: 560px; }
+  .hero-photo-frame img { height: 800px;}
   .hero-photo-caption { left: 18px; }
   .speaking-photo-panel img { min-height: 480px; }
 }
 
 @media (max-width: 620px) {
   .hero-photo-stage, .hero-photo-frame { min-height: 440px; }
-  .hero-photo-frame img { height: 440px; object-position: 24% center; }
+  .hero-photo-frame img { height:540px;object-position:50%18%;}
   .hero-photo-caption { left: 12px; right: 12px; bottom: 14px; min-width: 0; }
-  .language-guide-section, .media-press-section { padding-left: 22px; padding-right: 22px; }
+  .language-guide-section, .m-press-section { padding-left: 22px; padding-right: 22px; }
   .speaking-photo-panel img { min-height: 420px; }
   .shop-hero-photo blockquote { font-size: 1rem; }
 }
