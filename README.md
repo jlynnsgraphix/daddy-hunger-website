@@ -73,7 +73,8 @@ Copy the Client ID and generate a Client Secret.
 
 In the Netlify project, go to:
 
-**Project configuration → Access & security → OAuth → Authentication providers**
+**Project configuration → Access & security → OAuth → Authentication 
+providers**
 
 Install GitHub as a provider, then enter the Client ID and Client Secret.
 
@@ -179,3 +180,4 @@ The live CMS login will only work after the site is connected to GitHub and the 
 - `src/styles.css`: website design
 - `build.js`: static-site builder
 - `_site/`: generated website, do not edit manually
+- 
