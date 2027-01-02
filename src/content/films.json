@@ -1,6 +1,6 @@
 {
   "heading": "The films of The 10 Commandments of Fatherhood.",
-  "description": "One Commandment at a time, each one a story and a promise. This is the living library — new films are added as they are released.",
+  "description": "One Commandment at a time, each chapter of the book brought to the screen as a short cinematic story. Watch them in order, or begin with the one that finds you.",
   "trailer_url": "https://youtu.be/VcRIOt6w4Cg",
   "trailer_thumbnail": "",
   "films": [
@@ -27,7 +27,7 @@
       "slug": "decision-in-my-own-words",
       "title": "Commandment Five — The Decision (In My Own Words)",
       "promise": "The court story told by Ray himself, in his own real voice, from his Street Soldiers Radio interview.",
-      "youtube_url": "https://youtube.com/shorts/nXUleEO92QK",
+      "youtube_url": "https://youtube.com/shorts/nXUleEO92Qk",
       "description": "Companion to Commandment Five"
     },
     {
@@ -71,7 +71,7 @@
       "slug": "i-see-you-trying",
       "title": "Commandment One — Continue Becoming (I See You Trying)",
       "promise": "I know you are. I see that you're trying.",
-      "youtube_url": "https://youtube.com/shorts/ffQ-dNupe1Q",
+      "youtube_url": "https://youtube.com/shorts/ffQ-dNUpe1Q",
       "description": "Commandment One's film"
     }
   ],
