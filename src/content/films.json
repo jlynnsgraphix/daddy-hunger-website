@@ -1,9 +1,18 @@
 {
   "heading": "The films of The 10 Commandments of Fatherhood.",
   "description": "One Commandment at a time, each chapter of the book brought to the screen as a short cinematic story. Watch them in order, or begin with the one that finds you.",
-  "trailer_url": "https://youtu.be/VcRIOt6w4Cg",
+  "trailer_url": "https://youtu.be/VcRI0t6w4Cg",
   "trailer_thumbnail": "",
   "films": [
+    {
+      "slug": "i-need-my-father",
+      "title": "I Need My Father",
+      "promise": "Protect Thy Child's Heart.",
+      "youtube_url": "https://youtube.com/shorts/Dfm7UZkjoNc",
+      "thumbnail": "",
+      "description": "Commandment Three — Protect Thy Child's Heart.",
+      "released": true
+    },
     {
       "slug": "four",
       "title": "Commandment Four — Speak Life",
@@ -27,7 +36,7 @@
       "slug": "decision-in-my-own-words",
       "title": "Commandment Five — The Decision (In My Own Words)",
       "promise": "The court story told by Ray himself, in his own real voice, from his Street Soldiers Radio interview.",
-      "youtube_url": "https://youtube.com/shorts/nXUleEO92Qk",
+      "youtube_url": "https://youtube.com/shorts/nXULeEO92Qk",
       "description": "Companion to Commandment Five"
     },
     {
@@ -41,69 +50,96 @@
     },
     {
       "slug": "ten",
-      "title": "Commandment Ten — Break the Cycle and Leave a Healthy Legacy",
-      "promise": "I didn't want my children to inherit my wounds. I wanted them to inherit my love. I broke the cycle, and you can too.",
-      "youtube_url": "https://youtube.com/shorts/WAcfB6SLIgg",
+      "title": "The Ten Commandments of Fatherhood",
+      "promise": "The ten Commandments, read in full, in Ray's own voice.",
+      "youtube_url": "https://youtube.com/shorts/oXjY7xT1gD4",
       "thumbnail": "",
       "description": "",
       "released": true
     },
-    {      
-      "slug":"you-broke-the-curse",
-      "title":"You Broke the Curse — Max's Testimony",
-      "promise":"There should never be another fatherless child in our bloodline.",
-      "youtube_url": "https://youtube.com/shorts/KKhiz6HESvI",
+    {
+      "slug": "you-broke-the-curse",
+      "title": "Commandment Eight — You Broke the Curse",
+      "promise": "By refusing to repeat the past, you broke the curse — and made it possible for your family to live free.",
+      "youtube_url": "https://youtube.com/shorts/K3o5R1XlJk0",
       "thumbnail": "",
       "description": "",
       "released": true
     },
     {
       "slug": "walking-wounded",
-      "title": "Commandment Nine — Heal Thyself (The Walking Wounded)",
-      "promise": "When you look in the mirror, you only see half of you. Ray's own testimony, in his own voice, from the Daddy Hunger documentary. Its free companion guide is Beloved Before Performance: https://daddyhunger.org/guide",
-      "youtube_url": "https://youtube.com/shorts/dpy5nSAdZfY",
+      "title": "Commandment Nine — The Walking Wounded",
+      "promise": "Healing is not about forgetting the pain; it's about moving forward with it, on purpose.",
+      "youtube_url": "https://youtube.com/shorts/Vp8B8xB7Fq0",
       "thumbnail": "",
       "description": "",
       "released": true
     },
     {
-      "released": true,
       "slug": "i-see-you-trying",
-      "title": "Commandment One — Continue Becoming (I See You Trying)",
-      "promise": "I know you are. I see that you're trying.",
-      "youtube_url": "https://youtube.com/shorts/ffQ-dNUpe1Q",
-      "description": "Commandment One's film"
+      "title": "Commandment One — I See You Trying",
+      "promise": "Every father tries, in his own way. When you see a father trying, you see a man becoming.",
+      "youtube_url": "https://youtube.com/shorts/5FzE4c7Vw9E",
+      "thumbnail": "",
+      "description": "",
+      "released": true
     },
     {
       "slug": "one-last-conversation",
-      "title": "One Last Conversation",
-      "promise": "You were loved… because you were mine.",
-      "youtube_url": "https://www.youtube.com/watch?v=oeXoMHtBGF0",
+      "title": "Commandment Seven — One Last Conversation",
+      "promise": "There's a conversation you've been avoiding. Have it now, before it's too late.",
+      "youtube_url": "https://youtube.com/shorts/bRzU2m8YpJk",
       "thumbnail": "",
       "description": "",
+      "released": true
+    },
+    {
+      "slug": "foreword",
+      "title": "The Foreword",
+      "promise": "Dr. Joseph Marshall Jr. reads the foreword he wrote for the book — and tells you why he believes in the man who wrote it.",
+      "youtube_url": "https://youtu.be/QiKFaalPBbg",
+      "thumbnail": "",
+      "description": "Dr. Joseph Marshall Jr. — who has known Ray Upchurch for more than 20 years — reads the foreword he wrote for The 10 Commandments of Fatherhood, live on Street Soldiers Radio.\n\nFootage: Street Soldiers Radio / Alive & Free — shared by Dr. Marshall himself.",
+      "released": true
+    },
+    {
+      "slug": "max-and-milo-book",
+      "title": "Max and Milo Upchurch — On Their Father's Book",
+      "promise": "Ray's sons, Max and Milo, talk about the book on Street Soldiers Radio.",
+      "youtube_url": "https://youtu.be/yDtnJQSiDI0",
+      "thumbnail": "",
+      "description": "Ray's sons, Max and Milo, talk about the book on Street Soldiers Radio.",
+      "released": true
+    },
+    {
+      "slug": "ray-ten-commandments",
+      "title": "Ray Upchurch Reads the Ten Commandments",
+      "promise": "Ray reads all ten Commandments from the book, in his own voice, on Street Soldiers Radio.",
+      "youtube_url": "https://youtu.be/X9TbeP2vQEk",
+      "thumbnail": "",
+      "description": "Ray reads all ten Commandments from the book, in his own voice, on Street Soldiers Radio.",
+      "released": true
+    },
+    {
+      "slug": "educator-tanya-book",
+      "title": "Educator Tanya — On Daddy Hunger and the Book",
+      "promise": "An educator speaks about the book and the fathers and families she serves, on Street Soldiers Radio.",
+      "youtube_url": "https://youtu.be/d5IzNilYtJY",
+      "thumbnail": "",
+      "description": "An educator speaks about the book and the fathers and families she serves, on Street Soldiers Radio.",
       "released": true
     }
   ],
   "closing_heading": "Stories from the Book",
-  "closing_description": "Each of these stories comes from a chapter of The 10 Commandments of Fatherhood — with a reflection, a promise from Dad, and one step to take today."
-
-,
+  "closing_description": "Each of these stories comes from a chapter of The 10 Commandments of Fatherhood — with a reflection, a promise from Dad, and one step to take today.",
   "in_action": {
     "heading": "Daddy Hunger in Action — Living a Legacy Out Loud",
     "opening": "A labor of love, lived in real rooms, one clip at a time.",
     "films": [
-      {
-        "slug": "marshall-foreword",
-        "title": "Dr. Joseph Marshall Jr. Reads the Foreword",
-        "promise": "Dr. Joseph Marshall Jr., Street Soldiers Radio — reading the foreword he wrote for the book.",
-        "youtube_url": "https://youtu.be/QiKFaa1PBbg",
-        "thumbnail": "",
-        "description": "Dr. Joseph Marshall Jr. — who has known Ray Upchurch for more than 20 years — reads the foreword he wrote for The 10 Commandments of Fatherhood, live on Street Soldiers Radio.\n\nFootage: Street Soldiers Radio / Alive & Free — shared by Dr. Marshall himself.",
-        "released": true
-      },  
+      {"slug":"marshall-foreword","title":"Dr. Joseph Marshall Jr. Reads the Foreword","promise":"Dr. Joseph Marshall Jr., Street Soldiers Radio — reading the foreword he wrote for the book.","youtube_url":"https://youtu.be/QiKFaalPBbg","thumbnail":"","description":"Dr. Joseph Marshall Jr. — who has known Ray Upchurch for more than 20 years — reads the foreword he wrote for The 10 Commandments of Fatherhood, live on Street Soldiers Radio.\n\nFootage: Street Soldiers Radio / Alive & Free — shared by Dr. Marshall himself.","released":true},
       {"slug":"max-and-milo-book","title":"Max and Milo Upchurch — On Their Father's Book","promise":"Ray's sons, Max and Milo, talk about the book on Street Soldiers Radio.","youtube_url":"https://youtu.be/yDtnJQSiDI0","thumbnail":"","description":"Ray's sons, Max and Milo, talk about the book on Street Soldiers Radio.","released":true},
-      {"slug":"ray-ten-commandments","title":"Ray Upchurch Reads the Ten Commandments","promise":"Ray reads all ten Commandments from the book, in his own voice, on Street Soldiers Radio.","youtube_url":"https://youtu.be/X9TbePZvQEk","thumbnail":"","description":"Ray reads all ten Commandments from the book, in his own voice, on Street Soldiers Radio.","released":true},
-      {"slug":"educator-tanya-book","title":"Educator Tanya — On Daddy Hunger and the Book","promise":"An educator speaks about the book and the fathers and families she serves, on Street Soldiers Radio.","youtube_url":"https://youtu.be/d5IzNi1YtJY","thumbnail":"","description":"An educator speaks about the book and the fathers and families she serves, on Street Soldiers Radio.","released":true}
+      {"slug":"ray-ten-commandments","title":"Ray Upchurch Reads the Ten Commandments","promise":"Ray reads all ten Commandments from the book, in his own voice, on Street Soldiers Radio.","youtube_url":"https://youtu.be/X9TbeP2vQEk","thumbnail":"","description":"Ray reads all ten Commandments from the book, in his own voice, on Street Soldiers Radio.","released":true},
+      {"slug":"educator-tanya-book","title":"Educator Tanya — On Daddy Hunger and the Book","promise":"An educator speaks about the book and the fathers and families she serves, on Street Soldiers Radio.","youtube_url":"https://youtu.be/d5IzNilYtJY","thumbnail":"","description":"An educator speaks about the book and the fathers and families she serves, on Street Soldiers Radio.","released":true}
     ]
   }
 }
