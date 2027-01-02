@@ -14,6 +14,14 @@
       "released": true
     },
     {
+      "released": true,
+      "slug": "decision-in-my-own-words",
+      "title": "Commandment Five — The Decision (In My Own Words)",
+      "promise": "The court story told by Ray himself, in his own real voice, from his Street Soldiers Radio interview.",
+      "youtube_url": "https://youtube.com/shorts/nXUleEO92Qk",
+      "description": "Companion to Commandment Five"
+    },
+    {
       "slug": "decision",
       "title": "The Decision",
       "promise": "I could keep fighting this court, or I could love my sons. I decided I would never hate anyone more than I love my children. Not defeated. Decided.",
@@ -56,14 +64,6 @@
       "promise": "I know you are. I see that you're trying.",
       "youtube_url": "https://youtube.com/shorts/ffQ-dNUpe1Q",
       "description": "Commandment One's film"
-    },
-    {
-      "released": true,
-      "slug": "decision-in-my-own-words",
-      "title": "The Decision — In My Own Words",
-      "promise": "The court story told by Ray himself, in his own real voice, from his Street Soldiers Radio interview.",
-      "youtube_url": "https://youtube.com/shorts/IhGWbnajrvM",
-      "description": "Companion to Commandment Five"
     }
   ],
   "closing_heading": "Stories from the Book",
