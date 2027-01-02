@@ -1,6 +1,6 @@
 {
   "heading": "The films of The 10 Commandments of Fatherhood.",
-  "description": "One Commandment at a time, each one a story and a promise.",
+  "description": "One Commandment at a time, each one a story and a promise. This is the living library — new films are added as they are released.",
   "trailer_url": "https://youtu.be/VcRIOt6w4Cg",
   "trailer_thumbnail": "",
   "films": [
@@ -15,9 +15,9 @@
     },
     {
       "slug": "five",
-      "title": "Commandment Five — Never Make Thy Child Pay",
-      "promise": "My unfinished battles will not become my children's inheritance.",
-      "youtube_url": "https://youtube.com/shorts/3cZy9RzD5c4",
+      "title": "Commandment Five — Never Make Thy Child a Victim of “My Unfinished Life”",
+      "promise": "My unfinished battles will not become your inheritance. The greatest victory is making sure your children survive the fight with their hearts intact.",
+      "youtube_url": "https://youtube.com/shorts/3drB3xPdhi4",
       "thumbnail": "",
       "description": "",
       "released": true
@@ -26,27 +26,55 @@
       "released": true,
       "slug": "decision-in-my-own-words",
       "title": "Commandment Five — The Decision (In My Own Words)",
-      "promise": "The court story told by Ray himself.",
-      "youtube_url": "https://youtube.com/shorts/nXwQjXyZ9aB",
-      "description": "Companion to Commandment Five — Ray tells the court story in his own words."
+      "promise": "The court story told by Ray himself, in his own real voice, from his Street Soldiers Radio interview.",
+      "youtube_url": "https://youtube.com/shorts/nXUleEO92QK",
+      "description": "Companion to Commandment Five"
     },
     {
       "slug": "decision",
       "title": "The Decision",
-      "promise": "I could keep fighting this court case for years, or I could be a father. I can't do both.",
-      "youtube_url": "https://youtube.com/shorts/fK2mNpQrStUv",
+      "promise": "I could keep fighting this court case, or I could love my sons. I decided I would never hate anyone more than I love my children. Not defeated. Decided.",
+      "youtube_url": "https://youtube.com/shorts/frel6PQWNC0",
       "thumbnail": "",
       "description": "",
       "released": true
     },
     {
       "slug": "ten",
-      "title": "Commandment Ten — Build a Stage, Not a Cage",
-      "promise": "A father can build his son a stage — or a cage. I will not build a cage.",
-      "youtube_url": "https://youtube.com/shorts/aB1cDeFgHiJk",
+      "title": "Commandment Ten — Break the Cycle and Leave a Healthy Legacy",
+      "promise": "I didn't want my children to inherit my wounds. I wanted them to inherit my love. I broke the cycle, and you can too.",
+      "youtube_url": "https://youtube.com/shorts/WAcfB6SLIgg",
       "thumbnail": "",
       "description": "",
       "released": true
+    },
+    {
+      "slug": "walking-wounded",
+      "title": "Commandment Nine — Heal Thyself (The Walking Wounded)",
+      "promise": "When you look in the mirror, you only see half of you. Ray's own testimony, in his own voice, from the Daddy Hunger documentary. Its free companion guide is Beloved Before Performance: https://daddyhunger.org/guide",
+      "youtube_url": "https://youtube.com/shorts/dpy5nSAdZfY",
+      "thumbnail": "",
+      "description": "",
+      "released": true
+    },
+    {
+      "slug": "one-last-conversation",
+      "title": "One Last Conversation",
+      "promise": "You were loved… because you were mine.",
+      "youtube_url": "",
+      "thumbnail": "",
+      "description": "",
+      "released": true
+    },
+    {
+      "released": true,
+      "slug": "i-see-you-trying",
+      "title": "Commandment One — Continue Becoming (I See You Trying)",
+      "promise": "I know you are. I see that you're trying.",
+      "youtube_url": "https://youtube.com/shorts/ffQ-dNupe1Q",
+      "description": "Commandment One's film"
     }
-  ]
+  ],
+  "closing_heading": "Stories from the Book",
+  "closing_description": "Each of these stories comes from a chapter of The 10 Commandments of Fatherhood — with a reflection, a promise from Dad, and one step to take today."
 }
