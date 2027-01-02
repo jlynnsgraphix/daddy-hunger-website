@@ -296,6 +296,7 @@ function renderBook(settings, book, integrations) {
     <section class="section reader-section"><div class="section-heading centered narrow"><h2>${esc(book.reader_heading)}</h2></div><ul class="book-reader-list">${book.reader_items.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></section>
     <section class="section commandments-section"><div class="section-heading centered narrow"><h2>${esc(book.commandments_heading)}</h2><p>${esc(book.commandments_intro)}</p></div><div class="commandments-grid">${commandments}</div><div class="centered-actions button-row">${orderButtons(book)}</div></section>
     ${endorsementsBlock(book.endorsements_heading,book.endorsements)}
+    <section>${filmPlayer(book.foreword_video.youtube_url,book.foreword_video.title)}<p>${esc(book.foreword_video.caption)}</p></section>
     ${letterSignup(book,integrations)}
     <section id="buy" class="section buy-editorial"><div class="section-heading"><p class="eyebrow light">The Book</p><h2>${esc(book.purchase_heading)}</h2><p>${esc(book.purchase_description)}</p>${orderButtons(book,{dark:true,label:'Order from Daddy Hunger Press',amazonLabel:'Order on Amazon'})}</div><p class="gift-note">${esc(book.purchase_gift)}</p></section>
     <section class="section book-invite"><div class="section-heading centered narrow"><p class="eyebrow">Invite Ray to Speak</p><h2>${esc(book.speaking_heading)}</h2><p>${esc(book.speaking_description)}</p><a class="button primary" href="/speaking.html#inquiry">Invite Ray — contact form</a></div></section></main>`;
@@ -303,10 +304,10 @@ function renderBook(settings, book, integrations) {
 }
 function renderFilms(settings,films,book) {
   const trailer = filmPlayer(films.trailer_url,'The 10 Commandments of Fatherhood book trailer');
-  const cards = films.films.filter(releasedFilm).map(filmCard).join('');
+  const cards = films.films.filter(releasedFilm).map(filmCard).join(''),inAction=(films.in_action&&films.in_action.films||[]).filter(releasedFilm).map(filmCard).join(''),inActionSection=inAction?'<section\u0020class="section"><div\u0020class="section-heading"><h2>'+esc(films.in_action.heading)+'</h2><p>'+esc(films.in_action.opening)+'</p></div><div\u0020class="film-grid">'+inAction+'</div></section>':'';
   const body=`<main id="main"><section class="section film-library-hero"><div class="section-heading centered narrow"><p class="eyebrow">Watch the Films</p><h1>${esc(films.heading)}</h1><p>${esc(films.description)}</p></div>${trailer ? `<div id="trailer" class="film-feature"><h2>Book trailer</h2>${trailer}</div>` : ''}</section><section class="section film-library"><div class="section-heading"><p class="eyebrow">The film series</p><h2>Watch the stories.</h2></div>${cards ? `<div class="film-grid">${cards}</div>` : `<p class="film-status">The film library is being prepared. New films will appear here as they are released.</p>`}</section><section class="closing-cta"><p class="eyebrow light">The 10 Commandments of Fatherhood</p><h2>${esc(films.closing_heading)}</h2><p>${esc(films.closing_description)}</p>${orderButtons(book,{dark:true})}</section></main>`;
-  return pageShell({settings,title:'Watch the Films | Daddy Hunger',description:films.description,active:'films',ctaLabel:'Get your copy',ctaUrl:'/book.html#buy',body});
-}
+  return pageShell({settings,title:'Watch the Films | Daddy Hunger',description:films.description,active:'films',ctaLabel:'Get your copy',ctaUrl:'/book.html#buy',body:body.replace('<section\u0020class="closing-cta">',inActionSection+'<section\u0020class="closing-cta">')});
+} 
 function renderFilm(settings,film,films,book,integrations) {
   const available = releasedFilm(film);
   const others = films.films.filter(releasedFilm);
@@ -434,6 +435,7 @@ function build() {
   writeFile('guide.html', renderGuide(settings, guide));
   writeFile('films/index.html', renderFilms(settings,films,book));
   for(const film of films.films) writeFile(`${film.slug}/index.html`,renderFilm(settings,film,films,book,integrations));
+  ((films.in_action&&films.in_action.films)||[]).forEach(film=>writeFile(`films/${film.slug}/index.html`,renderFilm(settings,film,films,book,integrations)));
   writeFile('one-last-conversation-thanks.html', renderGuideThanks(settings, {
     pageTitle:'One Last Conversation', heading:'Your One Last Conversation handout is ready.',
     description:'Thank you for joining Daddy Hunger. Download One Last Conversation: A letter to write for the people you love below.',
