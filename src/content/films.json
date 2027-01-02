@@ -42,7 +42,7 @@
     {
       "slug": "ten",
       "title": "Commandment Ten — Break the Cycle and Leave a Healthy Legacy",
-      "promise": "I didn't want my children to inherit my wounds. I wanted them to inherit my love. I broke the cycle, and you can too.",
+      "promise": "I didn't want my children to inherit my wounds. I wanted them to inherit my love. I broke the cycle, and you can too."
       "youtube_url": "https://youtube.com/shorts/WAcfB6SLIgg",
       "thumbnail": "",
       "description": "",
@@ -86,4 +86,21 @@
   ],
   "closing_heading": "Stories from the Book",
   "closing_description": "Each of these stories comes from a chapter of The 10 Commandments of Fatherhood — with a reflection, a promise from Dad, and one step to take today."
+}
+,
+  "in_action": {
+    "heading": "Daddy Hunger in Action — Living a Legacy Out Loud",
+    "opening": "A labor of love, lived in real rooms, one clip at a time.",
+    "films": [
+      {
+        "slug": "marshall-foreword",
+        "title": "Dr. Joseph Marshall Jr. Reads the Foreword",
+        "promise": "Dr. Joseph Marshall Jr., Street Soldiers Radio — reading the foreword he wrote for the book.",
+        "youtube_url": "https://youtu.be/QiKFaa1PBbg",
+        "thumbnail": "",
+        "description": "Dr. Joseph Marshall Jr. — who has known Ray Upchurch for more than 20 years — reads the foreword he wrote for The 10 Commandments of Fatherhood, live on Street Soldiers Radio.\n\nFootage: Street Soldiers Radio / Alive & Free — shared by Dr. Marshall himself.",
+        "released": true
+      }
+    ]
+  }
 }
