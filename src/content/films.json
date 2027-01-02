@@ -41,8 +41,8 @@
     },
     {
       "slug": "ten",
-      "title": "Commandment Ten — Your Father Is Also a Child",
-      "promise": "The child of your father is never the enemy. To love your father is to love the part of you that still needs a father’s love.",
+      "title": "Commandment Ten — Break the Cycle and Leave a Healthy Legacy",
+      "promise": "I didn't want my children to inherit my wounds. I wanted them to inherit my love. I broke the cycle, and you can too.",
       "youtube_url": "https://youtube.com/shorts/WAcfB6SLIgg",
       "thumbnail": "",
       "description": "",
@@ -50,30 +50,31 @@
     },
     {
       "slug": "walking-wounded",
-      "title": "Commandment Nine — Walking Wounded",
-      "promise": "The wound of the father is carried by the son until it is healed. When you heal yourself, you heal your children too.",
+      "title": "Commandment Nine — Heal Thyself (The Walking Wounded)",
+      "promise": "When you look in the mirror, you only see half of you. Ray's own testimony, in his own voice, from the Daddy Hunger documentary. Its free companion guide is Beloved Before Performance: https://daddyhunger.org/guide",
       "youtube_url": "https://youtube.com/shorts/dpy5nSAdZfY",
       "thumbnail": "",
       "description": "",
       "released": true
     },
     {
+      "released": true,
       "slug": "i-see-you-trying",
-      "title": "Commandment One — I See You Trying",
-      "promise": "The first word is not a command, but a noticing. I see you trying, and that trying is enough to build a whole life on.",
+      "title": "Commandment One — Continue Becoming (I See You Trying)",
+      "promise": "I know you are. I see that you're trying.",
       "youtube_url": "https://youtube.com/shorts/ffQ-dNUpe1Q",
-      "thumbnail": "",
-      "description": "",
-      "released": true
+      "description": "Commandment One's film"
     },
     {
       "slug": "one-last-conversation",
       "title": "One Last Conversation",
-      "promise": "The letter I wrote to my two sons — a father’s final word, spoken in his own voice. If I could say only one thing to them, this is what I would say.",
+      "promise": "You were loved… because you were mine.",
       "youtube_url": "https://www.youtube.com/watch?v=oeXoMHtBGF0",
       "thumbnail": "",
       "description": "",
       "released": true
     }
-  ]
+  ],
+  "closing_heading": "Stories from the Book",
+  "closing_description": "Each of these stories comes from a chapter of The 10 Commandments of Fatherhood — with a reflection, a promise from Dad, and one step to take today."
 }
