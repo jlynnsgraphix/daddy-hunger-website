@@ -435,7 +435,7 @@ function build() {
   writeFile('guide.html', renderGuide(settings, guide));
   writeFile('films/index.html', renderFilms(settings,films,book));
   for(const film of films.films) writeFile(`${film.slug}/index.html`,renderFilm(settings,film,films,book,integrations));
-  ((films.in_action&&films.in_action.films)||[]).forEach(film=>writeFile(`f{film.slug}/index.html`,renderFilm(settings,film,films,book,integrations)));
+  ((films.in_action&&films.in_action.films)||[]).forEach(film=>writeFile($f{film.slug}/index.html`,renderFilm(settings,film,films,book,integrations)));
   writeFile('one-last-conversation-thanks.html', renderGuideThanks(settings, {
     pageTitle:'One Last Conversation', heading:'Your One Last Conversation handout is ready.',
     description:'Thank you for joining Daddy Hunger. Download One Last Conversation: A letter to write for the people you love below.',
