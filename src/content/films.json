@@ -100,7 +100,10 @@
         "thumbnail": "",
         "description": "Dr. Joseph Marshall Jr. — who has known Ray Upchurch for more than 20 years — reads the foreword he wrote for The 10 Commandments of Fatherhood, live on Street Soldiers Radio.\n\nFootage: Street Soldiers Radio / Alive & Free — shared by Dr. Marshall himself.",
         "released": true
-      }
+      },  
+      {"slug":"max-and-milo-book","title":"Max and Milo Upchurch — On Their Father's Book","promise":"Ray's sons, Max and Milo, talk about the book on Street Soldiers Radio.","youtube_url":"https://youtu.be/yDtnJQSiDI0","thumbnail":"","description":"Ray's sons, Max and Milo, talk about the book on Street Soldiers Radio.","released":true},
+      {"slug":"ray-ten-commandments","title":"Ray Upchurch Reads the Ten Commandments","promise":"Ray reads all ten Commandments from the book, in his own voice, on Street Soldiers Radio.","youtube_url":"https://youtu.be/X9TbePZvQEk","thumbnail":"","description":"Ray reads all ten Commandments from the book, in his own voice, on Street Soldiers Radio.","released":true},
+      {"slug":"educator-tanya-book","title":"Educator Tanya — On Daddy Hunger and the Book","promise":"An educator speaks about the book and the fathers and families she serves, on Street Soldiers Radio.","youtube_url":"https://youtu.be/d5IzNi1YtJY","thumbnail":"","description":"An educator speaks about the book and the fathers and families she serves, on Street Soldiers Radio.","released":true}
     ]
   }
 }
